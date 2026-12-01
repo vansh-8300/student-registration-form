@@ -3,77 +3,40 @@ body {
   padding: 20px;
   font-family: Arial, sans-serif;
   background: #f4f4f4;
-  color: #222;
 }
 
 .form-container {
-  max-width: 450px;
+  max-width: 400px;
   margin: 30px auto;
-  padding: 25px;
+  padding: 20px;
   background: white;
-  border: 1px solid #ddd;
 }
 
-h1 {
-  text-align: center;
-}
-
-.form-group {
-  margin-bottom: 15px;
-}
+h1 { text-align: center; }
+.form-group { margin-bottom: 15px; }
 
 label, legend {
   display: block;
-  margin-bottom: 6px;
+  margin-bottom: 5px;
   font-weight: bold;
 }
 
 input:not([type="radio"]), select {
   width: 100%;
-  padding: 10px;
+  padding: 9px;
   box-sizing: border-box;
-  border: 1px solid #ccc;
 }
 
-fieldset.form-group {
-  padding: 0;
-  border: 0;
-}
+fieldset { border: 0; padding: 0; }
+fieldset label { display: inline-block; font-weight: normal; margin-right: 10px; }
 
-fieldset label {
-  display: inline-block;
-  margin-right: 12px;
-  font-weight: normal;
-}
-
-fieldset input {
-  width: auto;
-}
-
-.error {
-  display: block;
-  margin-top: 4px;
-  color: red;
-  font-size: 13px;
-}
-
-.success-message {
-  color: green;
-  text-align: center;
-}
+.error { color: red; font-size: 13px; }
+#successMessage { color: green; text-align: center; }
 
 button {
   width: 100%;
-  padding: 11px;
+  padding: 10px;
   border: 0;
   background: #2563eb;
   color: white;
-  cursor: pointer;
-}
-
-@media (max-width: 500px) {
-  .form-container {
-    margin: 10px auto;
-    padding: 18px;
-  }
 }
